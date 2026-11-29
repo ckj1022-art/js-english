@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>國中英語小站</title>
+<meta name="description" content="國中英語單字與句型自學網站：基礎版與進階版，含發音、子音母音標示、句型對照與會考題型練習。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Nunito:wght@700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 溫和、清楚，一進來就知道要點哪一個
+   IDEA: 兩階台階——先打底、再進階
+   PICTURE: 兩張大卡片就是台階本身
+   COLOUR and TYPE: 深藍（基礎）、深青（進階）、向日葵黃；Noto Sans TC＋Nunito
+   LAYOUT: 標題 → 兩張並排卡片（手機上下排）→ 使用說明 */
+:root{color-scheme:light dark;--bg:light-dark(#f7f6f1,#0e1626);--card:light-dark(#fff,#16213a);--ink:light-dark(#1b2536,#e9eef8);--mute:light-dark(#596374,#a3b3cb);--line:light-dark(#e2dfd4,#2a3856);--sun:#ffc93c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Noto Sans TC",system-ui,sans-serif}
+.wrap{max-width:980px;margin:0 auto;padding:clamp(32px,6vw,72px) max(4vw,16px) 40px}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.08;margin:0 0 12px;text-wrap:balance}
+.lead{color:var(--mute);margin:0 0 32px;max-width:36em}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:end}
+.card{display:block;text-decoration:none;color:#fff;border-radius:22px;padding:28px 26px;position:relative;overflow:hidden;transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.card:focus-visible{outline:4px solid var(--sun);outline-offset:3px}
+.c1{background:#1f3a68;min-height:250px}
+.c2{background:#1d4a4a;min-height:320px}
+.step{display:inline-block;background:var(--sun);color:#1f3a68;font-weight:800;border-radius:999px;padding:2px 14px;font-size:15px;margin-bottom:14px}
+.card h2{font-size:30px;line-height:1.15;margin:0 0 10px}
+.card p{margin:0 0 16px;color:#dbe5f5}
+.card ul{margin:0;padding-left:1.2em;color:#eef3fb;font-size:16px}
+.go{position:absolute;right:22px;bottom:18px;font:800 26px Nunito,sans-serif;color:var(--sun)}
+.how{margin-top:36px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px}
+.how h3{margin:0 0 10px;font-size:20px}
+.how ol{margin:0;padding-left:1.3em}
+footer{color:var(--mute);font-size:14px;text-align:center;padding:10px 0 40px}
+@media(max-width:640px){.cards{grid-template-columns:minmax(0,1fr)}.c1,.c2{min-height:0;padding-bottom:56px}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>國中英語小站</h1>
+  <p class="lead">給想打好基礎、準備國中會考的孩子。先把基礎版走熟，再爬上進階版。每天一小步就好。</p>
+  <div class="cards">
+    <a class="card c1" href="basic/">
+      <span class="step">第一階</span>
+      <h2>打底小站（基礎版）</h2>
+      <p>國中核心單字＋三年主幹句型 30 個</p>
+      <ul><li>單字依主題分課，按喇叭聽發音</li><li>子音、母音底線，跟著拼讀</li><li>句型公式＋例句對照</li></ul>
+      <span class="go" aria-hidden="true">→</span>
+    </a>
+    <a class="card c2" href="advanced/">
+      <span class="step">第二階</span>
+      <h2>進階小站</h2>
+      <p>會考進階單字＋進階句型 24 個</p>
+      <ul><li>轉折詞、連接詞等閱讀關鍵字</li><li>時態、子句、詞類用法</li><li>仿會考題型練習</li></ul>
+      <span class="go" aria-hidden="true">→</span>
+    </a>
+  </div>
+  <div class="how">
+    <h3>怎麼用</h3>
+    <ol>
+      <li>選一個單字主題，按喇叭跟著唸，勾「遮住中文」自己考自己。</li>
+      <li>到「句型」先看使用時機，再看公式和例句，最後做「試試看」。</li>
+      <li>到「練習」做 10 題，錯的字會自動記下來，下次再練。</li>
+    </ol>
+  </div>
+</div>
+<footer>Design by Ray Chen／陳耿睿 · 學習進度存在這台裝置的瀏覽器裡</footer>
+</body>
+</html>
